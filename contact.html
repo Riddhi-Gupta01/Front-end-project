@@ -1,0 +1,100 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f9f9f9;
+color: #333;
+}
+header {
+background-color: #4CAF50;
+color: white;
+padding: 20px 0;
+text-align: center;
+}
+h1 {
+margin: 0;
+}
+.container {
+max-width: 900px;
+margin: 30px auto;
+padding: 0 20px;
+}
+.contact-info, .contact-form {
+background-color: white;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.contact-info h2, .contact-form h2 {
+margin-top: 0;
+color: #4CAF50;
+}
+.contact-info p {
+margin: 5px 0;
+}
+form input, form textarea, form button {
+width: 100%;
+padding: 10px;
+margin-top: 10px;
+margin-bottom: 20px;
+border-radius: 4px;
+border: 1px solid #ccc;
+font-size: 16px;
+}
+form button {
+background-color: #4CAF50;
+color: white;
+border: none;
+cursor: pointer;
+}
+form button:hover {
+background-color: #45a049;
+}
+iframe {
+width: 100%;
+height: 300px;
+border: 0;
+border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>The Veg Box Restaurant</h1>
+</header>
+<div class="container">
+<div class="contact-info">
+<center><h2>Contact Information</h2>
+<p><strong>Address:</strong> 123 Green Street, Veggie City, Country</p>
+<p><strong>Phone:</strong> +1 234 567 890</p>
+<p><strong>Email:</strong>info@thevegboxrestaurant.com</p></center>
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019756212928!2d-122.41941518468105!3d37.77492977975945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064c9c0e9ff%3A0x9e0190b1a9de9aa8!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" 
+allowfullscreen="" loading="lazy"></iframe>
+</div>
+
+<div class="contact-form">
+<h2>Send Us a Message</h2>
+<form onsubmit="sendMessage(); return false;">
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<script>
+function sendMessage() {
+alert("✅ Your message has been submitted!");
+}
+</script>
+</div>
+</div>
+</body>
+</html>
